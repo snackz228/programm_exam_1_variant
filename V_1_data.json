@@ -1,0 +1,2702 @@
+[
+    {
+        "order_uuid": "f6a4c7c4-3481-45c9-b5f8-acfa06686ec8",
+        "customer": "Burt",
+        "status": "Отменен",
+        "price": 2445,
+        "start_date": "14.12.2026",
+        "end_date": "14.01.2027",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "390f9037-6248-4130-a359-60dcbe5223d2",
+        "customer": "Lincoln",
+        "status": "В пути",
+        "price": 4201,
+        "start_date": "01.12.2026",
+        "end_date": "10.12.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "4b953753-a3bd-48fd-9be8-509f663794eb",
+        "customer": "Dania",
+        "status": "Отменен",
+        "price": 3366,
+        "start_date": "13.12.2026",
+        "end_date": "06.01.2027",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "a98a88c4-285f-4dde-97cf-88f47841afb4",
+        "customer": "Ronnie",
+        "status": "Оформлен",
+        "price": 5074,
+        "start_date": "26.11.2026",
+        "end_date": "08.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "bcc77605-474d-4d72-9624-203c867487f1",
+        "customer": "Emile",
+        "status": "Доставлен",
+        "price": 212,
+        "start_date": "23.10.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 23
+    },
+    {
+        "order_uuid": "942751ff-9dc0-4682-ac2d-18d8fe4b2b0f",
+        "customer": "Dollie",
+        "status": "Доставлен",
+        "price": 1003,
+        "start_date": "25.10.2026",
+        "end_date": "22.11.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "af50c72d-1397-4844-8e51-624d013da2df",
+        "customer": "Eura",
+        "status": "Доставлен",
+        "price": 3859,
+        "start_date": "05.10.2026",
+        "end_date": "23.10.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "23f4debf-19af-4200-9c69-181e0841673e",
+        "customer": "Eldridge",
+        "status": "Отменен",
+        "price": 367,
+        "start_date": "10.12.2026",
+        "end_date": "16.01.2027",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "431f93e9-4ed2-4eaa-b8f6-a68fff2da21f",
+        "customer": "Jere",
+        "status": "Отменен",
+        "price": 3755,
+        "start_date": "22.11.2026",
+        "end_date": "23.12.2026",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "2b22e6bb-a958-45e8-9279-f2098791f469",
+        "customer": "Shelby",
+        "status": "Отменен",
+        "price": 4389,
+        "start_date": "05.12.2026",
+        "end_date": "02.01.2027",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "766bc0c7-512d-4d84-bec2-613e2780afd2",
+        "customer": "Marty",
+        "status": "Отменен",
+        "price": 2610,
+        "start_date": "27.12.2026",
+        "end_date": "09.01.2027",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "34680882-36d4-4345-bd50-edd590e2f700",
+        "customer": "Sherise",
+        "status": "В пути",
+        "price": 2211,
+        "start_date": "26.12.2026",
+        "end_date": "16.01.2027",
+        "delivery_days": 21
+    },
+    {
+        "order_uuid": "7a6c90a9-cc12-472e-90b3-22dbf4da6e13",
+        "customer": "Shannon",
+        "status": "Оформлен",
+        "price": 2279,
+        "start_date": "13.12.2026",
+        "end_date": "28.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "b86efd88-cf4c-4b8b-8cbe-2978a80ef5e1",
+        "customer": "Agustin",
+        "status": "Оформлен",
+        "price": 5355,
+        "start_date": "03.12.2026",
+        "end_date": "25.12.2026",
+        "delivery_days": 22
+    },
+    {
+        "order_uuid": "df685bcb-4d73-455e-ad0d-2a2c87c09555",
+        "customer": "Michel",
+        "status": "Доставлен",
+        "price": 915,
+        "start_date": "15.10.2026",
+        "end_date": "27.10.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "ae0ef444-ac09-4f61-9066-e13427f4d034",
+        "customer": "Reuben",
+        "status": "Отменен",
+        "price": 1488,
+        "start_date": "10.12.2026",
+        "end_date": "22.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "e9a9afd5-93d0-4c95-a1c5-311cc39fc593",
+        "customer": "Donn",
+        "status": "Доставлен",
+        "price": 3312,
+        "start_date": "19.10.2026",
+        "end_date": "06.11.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "daf57438-ae14-403f-8474-06d9e48ea281",
+        "customer": "Kay",
+        "status": "Доставлен",
+        "price": 3409,
+        "start_date": "07.10.2026",
+        "end_date": "14.11.2026",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "240aad13-9b35-4aec-afce-4149a96d9538",
+        "customer": "Chung",
+        "status": "Доставлен",
+        "price": 1671,
+        "start_date": "17.10.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "602b62bf-4c3c-472c-a913-d2c3cbc77b5a",
+        "customer": "Desmond",
+        "status": "В пути",
+        "price": 2163,
+        "start_date": "16.11.2026",
+        "end_date": "25.12.2026",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "1bcfb133-513a-4b71-acfb-ff86555c2bc9",
+        "customer": "Harry",
+        "status": "Отменен",
+        "price": 747,
+        "start_date": "11.11.2026",
+        "end_date": "18.12.2026",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "820a5aa3-08dc-424e-820e-0973cc2b62b0",
+        "customer": "Bud",
+        "status": "Отменен",
+        "price": 4992,
+        "start_date": "24.12.2026",
+        "end_date": "31.12.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "9f120ec6-cfb6-4183-a20d-ededf020a5a5",
+        "customer": "Nestor",
+        "status": "Отменен",
+        "price": 576,
+        "start_date": "20.11.2026",
+        "end_date": "25.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "6a67b0b9-bfe4-4d08-834e-ae038472670a",
+        "customer": "Jonah",
+        "status": "Отменен",
+        "price": 1652,
+        "start_date": "13.11.2026",
+        "end_date": "13.12.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "3e0707d3-06cd-4753-b933-2ab5e38e8d1c",
+        "customer": "Bernie",
+        "status": "Доставлен",
+        "price": 4515,
+        "start_date": "16.11.2026",
+        "end_date": "01.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "2a341d81-06ce-4e51-aa08-b8aa0888469f",
+        "customer": "Lizette",
+        "status": "В пути",
+        "price": 4893,
+        "start_date": "08.12.2026",
+        "end_date": "19.12.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "9502791a-5255-484f-b1d5-3c28738bb7db",
+        "customer": "Moises",
+        "status": "В пути",
+        "price": 5823,
+        "start_date": "13.12.2026",
+        "end_date": "12.01.2027",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "81f92d21-a7b1-4a92-a91b-b4bcc4e97195",
+        "customer": "Keneth",
+        "status": "Оформлен",
+        "price": 2259,
+        "start_date": "27.12.2026",
+        "end_date": "09.01.2027",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "09c07980-81c6-46b4-a0a5-e04d1c8e2972",
+        "customer": "Hermine",
+        "status": "Доставлен",
+        "price": 1496,
+        "start_date": "23.10.2026",
+        "end_date": "03.11.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "5ef09ada-f7fb-4900-8d35-48eaa072ce5c",
+        "customer": "Kasandra",
+        "status": "Отменен",
+        "price": 2914,
+        "start_date": "29.11.2026",
+        "end_date": "05.01.2027",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "e174ab06-2f11-433e-9f8f-64be32014904",
+        "customer": "Vince",
+        "status": "Доставлен",
+        "price": 5373,
+        "start_date": "09.10.2026",
+        "end_date": "03.11.2026",
+        "delivery_days": 25
+    },
+    {
+        "order_uuid": "a4f92448-7ca4-4af8-a936-1da7a3a7e390",
+        "customer": "Roma",
+        "status": "Доставлен",
+        "price": 3185,
+        "start_date": "16.10.2026",
+        "end_date": "02.11.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "a6eac90d-42e3-4393-b483-eed2f3a76b22",
+        "customer": "Tarsha",
+        "status": "Доставлен",
+        "price": 4801,
+        "start_date": "09.10.2026",
+        "end_date": "19.10.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "aa8332e4-6734-4b30-b9f9-9dcdadbc6e89",
+        "customer": "Marta",
+        "status": "Доставлен",
+        "price": 1346,
+        "start_date": "02.10.2026",
+        "end_date": "23.10.2026",
+        "delivery_days": 21
+    },
+    {
+        "order_uuid": "b8dccb8b-b53a-40b1-96a4-bed09454d9cf",
+        "customer": "Gordon",
+        "status": "В пути",
+        "price": 1632,
+        "start_date": "12.11.2026",
+        "end_date": "16.12.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "94df53ac-e03f-4ddc-ac40-d9e4aedd397a",
+        "customer": "Elisha",
+        "status": "Доставлен",
+        "price": 1442,
+        "start_date": "20.10.2026",
+        "end_date": "31.10.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "d2dde5e0-16b8-4916-a527-218c8cc04a86",
+        "customer": "Fidel",
+        "status": "Отменен",
+        "price": 5935,
+        "start_date": "10.12.2026",
+        "end_date": "20.12.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "73a5c4a6-b65d-4156-9686-f0e32860b7fd",
+        "customer": "Yanira",
+        "status": "Доставлен",
+        "price": 654,
+        "start_date": "12.11.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "04782dd2-d2e0-4aa9-b0f6-6b3c4dc2544d",
+        "customer": "Mauricio",
+        "status": "Оформлен",
+        "price": 2371,
+        "start_date": "14.11.2026",
+        "end_date": "19.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "05e82506-a6d3-497f-a0c9-e14300a98803",
+        "customer": "Antony",
+        "status": "Доставлен",
+        "price": 2940,
+        "start_date": "01.10.2026",
+        "end_date": "09.11.2026",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "fe5056b2-f232-4882-9c59-58b8f8c4dc1b",
+        "customer": "Chasity",
+        "status": "В пути",
+        "price": 3229,
+        "start_date": "01.12.2026",
+        "end_date": "05.01.2027",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "825ff1fa-fc63-44b7-b3e2-cf82aea58a05",
+        "customer": "Shondra",
+        "status": "Доставлен",
+        "price": 3409,
+        "start_date": "21.10.2026",
+        "end_date": "08.11.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "5cdcc4b6-348a-4860-9932-44f6acf5bf66",
+        "customer": "Kum",
+        "status": "Доставлен",
+        "price": 2304,
+        "start_date": "01.11.2026",
+        "end_date": "10.11.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "f8abfc51-ace8-456b-bece-d1006a740222",
+        "customer": "Angelyn",
+        "status": "Отменен",
+        "price": 4775,
+        "start_date": "15.12.2026",
+        "end_date": "05.01.2027",
+        "delivery_days": 21
+    },
+    {
+        "order_uuid": "f6e71901-bfef-40b0-bcb7-d33b86cd4a92",
+        "customer": "Caitlyn",
+        "status": "Доставлен",
+        "price": 5923,
+        "start_date": "06.10.2026",
+        "end_date": "30.10.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "cc4d40e6-1a58-4c67-a9da-ef6b7146a1f1",
+        "customer": "Tisa",
+        "status": "Отменен",
+        "price": 1569,
+        "start_date": "24.12.2026",
+        "end_date": "25.01.2027",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "5a4ba92f-8b75-4127-96d0-2f5d0fcb189b",
+        "customer": "Modesto",
+        "status": "Доставлен",
+        "price": 1707,
+        "start_date": "12.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "5b76bd4c-69fe-4271-a69e-8ca3cd07ad31",
+        "customer": "Sofia",
+        "status": "Доставлен",
+        "price": 5260,
+        "start_date": "31.10.2026",
+        "end_date": "04.12.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "ec88930c-d19e-4dec-bda8-54c630e66819",
+        "customer": "Priscilla",
+        "status": "Доставлен",
+        "price": 5328,
+        "start_date": "04.10.2026",
+        "end_date": "22.10.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "eeb4d838-49c6-4c0a-86e3-8b9e5ced44da",
+        "customer": "Gaye",
+        "status": "Доставлен",
+        "price": 2544,
+        "start_date": "23.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "d825eb1d-6302-4d67-b58f-5d5e421b00cd",
+        "customer": "Lincoln",
+        "status": "Доставлен",
+        "price": 1402,
+        "start_date": "03.11.2026",
+        "end_date": "02.12.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "b81884c4-48fc-47fb-812d-2f03a4b9e8eb",
+        "customer": "Jann",
+        "status": "Доставлен",
+        "price": 4545,
+        "start_date": "08.11.2026",
+        "end_date": "22.11.2026",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "3387f966-e42c-4dc5-932c-a05942c1ecd3",
+        "customer": "Lilli",
+        "status": "Отменен",
+        "price": 1771,
+        "start_date": "28.11.2026",
+        "end_date": "03.01.2027",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "f14ad2bc-22ed-4c96-80cd-2ab968368705",
+        "customer": "Maggie",
+        "status": "Доставлен",
+        "price": 1441,
+        "start_date": "18.10.2026",
+        "end_date": "17.11.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "4df33c89-4a12-4321-aa27-97b0aab5bea0",
+        "customer": "Brock",
+        "status": "Отменен",
+        "price": 2137,
+        "start_date": "26.11.2026",
+        "end_date": "15.12.2026",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "ba47f502-f9e0-4503-9a2d-2ad52fdab57e",
+        "customer": "Marta",
+        "status": "Отменен",
+        "price": 4796,
+        "start_date": "19.12.2026",
+        "end_date": "13.01.2027",
+        "delivery_days": 25
+    },
+    {
+        "order_uuid": "707f412f-c009-4360-9644-93b0b08c9b50",
+        "customer": "Beverly",
+        "status": "Доставлен",
+        "price": 5469,
+        "start_date": "02.10.2026",
+        "end_date": "12.10.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "d8c5e0ee-4cfd-446c-aac8-1320068a7c3d",
+        "customer": "Arnulfo",
+        "status": "Отменен",
+        "price": 3209,
+        "start_date": "02.12.2026",
+        "end_date": "07.01.2027",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "6d377184-0433-4442-8ef1-1e80fd88783d",
+        "customer": "Dominick",
+        "status": "Доставлен",
+        "price": 2213,
+        "start_date": "17.10.2026",
+        "end_date": "06.11.2026",
+        "delivery_days": 20
+    },
+    {
+        "order_uuid": "5d93dcc0-bbbf-488c-99e9-ad9c2138d621",
+        "customer": "Graham",
+        "status": "Доставлен",
+        "price": 5516,
+        "start_date": "06.11.2026",
+        "end_date": "17.11.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "24f6d457-9f53-4a38-b158-0a096f4b7740",
+        "customer": "Kelly",
+        "status": "Отменен",
+        "price": 2450,
+        "start_date": "30.11.2026",
+        "end_date": "13.12.2026",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "acc46652-8d9e-49c7-a9cd-34ee0fd20c15",
+        "customer": "Devin",
+        "status": "Доставлен",
+        "price": 4248,
+        "start_date": "11.11.2026",
+        "end_date": "19.11.2026",
+        "delivery_days": 8
+    },
+    {
+        "order_uuid": "186dfe24-3c2d-4ca6-9a75-0d1036d7f864",
+        "customer": "Tam",
+        "status": "Отменен",
+        "price": 2837,
+        "start_date": "29.11.2026",
+        "end_date": "07.01.2027",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "a57fe0b6-ac99-4525-a08a-8219a3efcec8",
+        "customer": "Teddy",
+        "status": "Доставлен",
+        "price": 4948,
+        "start_date": "23.11.2026",
+        "end_date": "05.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "a99634b1-1f5a-49d1-910a-fa9409ee2b62",
+        "customer": "Zachary",
+        "status": "Доставлен",
+        "price": 2635,
+        "start_date": "08.10.2026",
+        "end_date": "01.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "b90bca81-a3ed-48e5-bf86-ba2cbd2c7c2d",
+        "customer": "Lindy",
+        "status": "Доставлен",
+        "price": 1293,
+        "start_date": "25.10.2026",
+        "end_date": "28.11.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "77faec56-bc46-4093-88ca-c4b91bbf44a3",
+        "customer": "Jeramy",
+        "status": "Доставлен",
+        "price": 3258,
+        "start_date": "21.10.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "c18db575-dad4-4fa5-87eb-ac539555404f",
+        "customer": "Margarito",
+        "status": "Доставлен",
+        "price": 4812,
+        "start_date": "22.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "7a337dfb-b4bd-4323-9ee9-177883c862ef",
+        "customer": "Ellie",
+        "status": "Отменен",
+        "price": 904,
+        "start_date": "12.12.2026",
+        "end_date": "08.01.2027",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "69487091-73f1-442b-8c29-391703bea62f",
+        "customer": "Isaac",
+        "status": "Доставлен",
+        "price": 870,
+        "start_date": "24.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "ebd08f2c-a786-4eac-8670-3cd6a7ecf241",
+        "customer": "Rafael",
+        "status": "Оформлен",
+        "price": 1878,
+        "start_date": "13.11.2026",
+        "end_date": "11.12.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "e3a0dc29-0d2e-47cd-a1cd-e2ea17ade4ed",
+        "customer": "Jacinto",
+        "status": "Доставлен",
+        "price": 1172,
+        "start_date": "17.10.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "17fb7486-59a7-4c13-b660-ce8b656b1968",
+        "customer": "Chung",
+        "status": "Доставлен",
+        "price": 2648,
+        "start_date": "31.10.2026",
+        "end_date": "06.11.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "985b467b-3a64-4145-a793-ae02ce619898",
+        "customer": "Hal",
+        "status": "Доставлен",
+        "price": 3340,
+        "start_date": "27.10.2026",
+        "end_date": "18.11.2026",
+        "delivery_days": 22
+    },
+    {
+        "order_uuid": "65d13a7a-ea8d-40c7-811b-236edc3c2d37",
+        "customer": "Mahalia",
+        "status": "Доставлен",
+        "price": 1535,
+        "start_date": "06.10.2026",
+        "end_date": "21.10.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "f09db4fb-c82d-490b-84f2-ba3e0ef86d56",
+        "customer": "Marquetta",
+        "status": "В пути",
+        "price": 4152,
+        "start_date": "19.12.2026",
+        "end_date": "03.01.2027",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "48634301-aebb-49ed-84de-4fcd328145f0",
+        "customer": "Alysa",
+        "status": "Доставлен",
+        "price": 3428,
+        "start_date": "05.10.2026",
+        "end_date": "03.11.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "0d96617b-3fa3-481e-841f-e1cf1be98927",
+        "customer": "Dewayne",
+        "status": "В пути",
+        "price": 5243,
+        "start_date": "11.11.2026",
+        "end_date": "07.12.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "cf010df2-425a-42c9-82ae-8dbddf8b7671",
+        "customer": "Jen",
+        "status": "Доставлен",
+        "price": 4853,
+        "start_date": "20.11.2026",
+        "end_date": "05.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "f457099e-cef3-43ae-86fc-dc01b3db1a5c",
+        "customer": "Dotty",
+        "status": "Оформлен",
+        "price": 4109,
+        "start_date": "29.12.2026",
+        "end_date": "03.01.2027",
+        "delivery_days": 5
+    },
+    {
+        "order_uuid": "eb8866f0-4666-4585-bf0a-faf44dad86e2",
+        "customer": "Soledad",
+        "status": "Доставлен",
+        "price": 1657,
+        "start_date": "14.11.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "64351817-15d6-4dfc-81af-44aab6b6a8a4",
+        "customer": "Carmela",
+        "status": "Доставлен",
+        "price": 5034,
+        "start_date": "03.10.2026",
+        "end_date": "12.10.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "b02f6a11-a68d-4a89-97ff-b157b3b52ed1",
+        "customer": "Dorian",
+        "status": "Оформлен",
+        "price": 539,
+        "start_date": "21.12.2026",
+        "end_date": "28.01.2027",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "93a270f0-fd02-4c80-9bbf-dabf78400123",
+        "customer": "Joette",
+        "status": "Оформлен",
+        "price": 3446,
+        "start_date": "30.11.2026",
+        "end_date": "09.12.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "2955ef43-7dc2-4eed-925c-86c5221c1202",
+        "customer": "Christena",
+        "status": "Доставлен",
+        "price": 2028,
+        "start_date": "06.11.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "cd96b62b-47c4-4cce-9fac-8310063cad02",
+        "customer": "Virginia",
+        "status": "Доставлен",
+        "price": 1562,
+        "start_date": "17.10.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 40
+    },
+    {
+        "order_uuid": "9b39ed08-b8e1-4993-ba7a-6b7c4a959dd0",
+        "customer": "Ricardo",
+        "status": "Доставлен",
+        "price": 4219,
+        "start_date": "02.10.2026",
+        "end_date": "20.10.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "fed388e8-f68c-4a61-9871-bac1190f98a8",
+        "customer": "Alfredo",
+        "status": "Доставлен",
+        "price": 5215,
+        "start_date": "27.10.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "886118e4-28e5-49d3-ab9f-bcf4bafb1a09",
+        "customer": "Annetta",
+        "status": "Доставлен",
+        "price": 4632,
+        "start_date": "30.10.2026",
+        "end_date": "23.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "a43f29df-3c9e-41c7-a9d8-ae2f8d0b5459",
+        "customer": "Ronny",
+        "status": "Доставлен",
+        "price": 2795,
+        "start_date": "18.10.2026",
+        "end_date": "01.11.2026",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "320e8ab2-5451-44ec-ba22-26c2c278f6e3",
+        "customer": "Corazon",
+        "status": "В пути",
+        "price": 3317,
+        "start_date": "15.12.2026",
+        "end_date": "20.12.2026",
+        "delivery_days": 5
+    },
+    {
+        "order_uuid": "47f382f1-3b07-499b-bb10-d6ca58cb8345",
+        "customer": "Kam",
+        "status": "Оформлен",
+        "price": 2293,
+        "start_date": "06.11.2026",
+        "end_date": "08.12.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "e1354104-f2e9-4672-aba3-48b0d375f42b",
+        "customer": "Caitlyn",
+        "status": "Отменен",
+        "price": 5589,
+        "start_date": "07.12.2026",
+        "end_date": "10.01.2027",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "b2b638ab-50bf-47a8-bd6b-0d86559063c6",
+        "customer": "Risa",
+        "status": "Оформлен",
+        "price": 821,
+        "start_date": "18.11.2026",
+        "end_date": "27.12.2026",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "d74de793-3a1e-4cc9-9e2c-7603f24f0493",
+        "customer": "Briana",
+        "status": "Отменен",
+        "price": 4982,
+        "start_date": "12.12.2026",
+        "end_date": "20.01.2027",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "35255ba9-a87f-40a7-b1be-290384a5976d",
+        "customer": "Leonia",
+        "status": "Доставлен",
+        "price": 3012,
+        "start_date": "06.11.2026",
+        "end_date": "05.12.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "54157fb3-79ae-4722-8a68-01669bde6f92",
+        "customer": "Deadra",
+        "status": "Отменен",
+        "price": 4442,
+        "start_date": "05.12.2026",
+        "end_date": "10.01.2027",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "7e656e58-c958-4f8e-820f-198296c7589a",
+        "customer": "Sana",
+        "status": "Доставлен",
+        "price": 471,
+        "start_date": "17.10.2026",
+        "end_date": "24.10.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "dfba5e86-b3cd-45d5-abfd-4dfdb60a67fc",
+        "customer": "Katrina",
+        "status": "Доставлен",
+        "price": 455,
+        "start_date": "07.11.2026",
+        "end_date": "01.12.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "88309b05-34de-41cf-b65a-c2e433949a2d",
+        "customer": "Shelba",
+        "status": "Доставлен",
+        "price": 5038,
+        "start_date": "19.10.2026",
+        "end_date": "12.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "8d18f667-ba0e-475e-aef9-c37d1980a9d6",
+        "customer": "Diana",
+        "status": "Отменен",
+        "price": 2765,
+        "start_date": "03.12.2026",
+        "end_date": "08.12.2026",
+        "delivery_days": 5
+    },
+    {
+        "order_uuid": "9c13f562-9659-4e1d-98f4-3b39b9303292",
+        "customer": "Wally",
+        "status": "Доставлен",
+        "price": 1482,
+        "start_date": "16.10.2026",
+        "end_date": "04.11.2026",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "0d1933c2-1af2-4384-aac2-c1e35790b641",
+        "customer": "Felipe",
+        "status": "Оформлен",
+        "price": 5489,
+        "start_date": "19.11.2026",
+        "end_date": "21.12.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "f5572661-ca4e-47e3-ab53-0787910c6577",
+        "customer": "Bennett",
+        "status": "Отменен",
+        "price": 901,
+        "start_date": "27.12.2026",
+        "end_date": "10.01.2027",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "6e978c9b-2287-4bb6-b2a9-d5c7b56fc5d1",
+        "customer": "Ellie",
+        "status": "Оформлен",
+        "price": 623,
+        "start_date": "20.11.2026",
+        "end_date": "19.12.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "1e37f0ec-d202-4d9c-a11c-19171970f6d1",
+        "customer": "Alida",
+        "status": "Доставлен",
+        "price": 2739,
+        "start_date": "12.10.2026",
+        "end_date": "17.11.2026",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "ce4dc943-1b03-4bd3-82a0-0c7788a41438",
+        "customer": "Landon",
+        "status": "В пути",
+        "price": 1291,
+        "start_date": "27.11.2026",
+        "end_date": "28.12.2026",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "9f8053a8-459e-43e6-9cd1-e246739ce05c",
+        "customer": "Connie",
+        "status": "Доставлен",
+        "price": 2619,
+        "start_date": "29.11.2026",
+        "end_date": "06.12.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "fec98ec8-77a1-426d-a832-b82b63021eca",
+        "customer": "Clair",
+        "status": "Доставлен",
+        "price": 3444,
+        "start_date": "25.10.2026",
+        "end_date": "19.11.2026",
+        "delivery_days": 25
+    },
+    {
+        "order_uuid": "c4c91921-85c9-4e95-afa0-c38a9e101d9f",
+        "customer": "Jo",
+        "status": "Доставлен",
+        "price": 5409,
+        "start_date": "24.10.2026",
+        "end_date": "03.11.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "fd96b657-2b1c-4679-9d77-6bd96dd9faa7",
+        "customer": "Grady",
+        "status": "Доставлен",
+        "price": 3830,
+        "start_date": "25.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "f0f3f2e6-2847-4f9e-a98b-4a2eb338edc8",
+        "customer": "Tashia",
+        "status": "В пути",
+        "price": 3249,
+        "start_date": "14.12.2026",
+        "end_date": "07.01.2027",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "764ca456-ed54-4f88-be0b-d32d01f7d7f4",
+        "customer": "Chara",
+        "status": "Отменен",
+        "price": 2647,
+        "start_date": "01.12.2026",
+        "end_date": "09.01.2027",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "54a77982-65ca-42dc-ab89-8f22056d5b8a",
+        "customer": "Delta",
+        "status": "Отменен",
+        "price": 5478,
+        "start_date": "23.12.2026",
+        "end_date": "27.01.2027",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "00671051-2379-4b1f-a775-be85a87a7151",
+        "customer": "Curtis",
+        "status": "Отменен",
+        "price": 858,
+        "start_date": "06.12.2026",
+        "end_date": "18.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "ad201327-96fd-4b9e-b63d-4ddfb714f8fd",
+        "customer": "Velvet",
+        "status": "Оформлен",
+        "price": 1432,
+        "start_date": "02.12.2026",
+        "end_date": "25.12.2026",
+        "delivery_days": 23
+    },
+    {
+        "order_uuid": "7c3ae88f-53d9-4271-8ab0-3c81db051d71",
+        "customer": "Rina",
+        "status": "Доставлен",
+        "price": 2151,
+        "start_date": "20.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "cbd0c188-e522-450a-ac89-5bac9ad8b153",
+        "customer": "Delila",
+        "status": "Оформлен",
+        "price": 3960,
+        "start_date": "29.11.2026",
+        "end_date": "15.12.2026",
+        "delivery_days": 16
+    },
+    {
+        "order_uuid": "004638b2-058c-4e26-8d35-019d615f8c18",
+        "customer": "Wilson",
+        "status": "Отменен",
+        "price": 5975,
+        "start_date": "06.12.2026",
+        "end_date": "11.12.2026",
+        "delivery_days": 5
+    },
+    {
+        "order_uuid": "ff8cef64-daf1-4285-82ad-4ab99c566cbe",
+        "customer": "Suellen",
+        "status": "Доставлен",
+        "price": 2676,
+        "start_date": "23.10.2026",
+        "end_date": "16.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "5921f23e-da50-4269-93f5-07580f38a026",
+        "customer": "Doug",
+        "status": "Доставлен",
+        "price": 5067,
+        "start_date": "26.11.2026",
+        "end_date": "03.12.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "2f8d893c-e1c8-4fce-8156-bca431182bd0",
+        "customer": "Jan",
+        "status": "В пути",
+        "price": 3925,
+        "start_date": "22.12.2026",
+        "end_date": "18.01.2027",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "b2f335e4-9bad-45a2-9ffd-ce32483492ce",
+        "customer": "Kristopher",
+        "status": "Доставлен",
+        "price": 2016,
+        "start_date": "26.10.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "ad870dcc-198a-44cd-8ba2-0f466e00b2b9",
+        "customer": "Lillian",
+        "status": "Оформлен",
+        "price": 2476,
+        "start_date": "22.11.2026",
+        "end_date": "26.12.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "43d49d8c-e7ae-4b4f-baf5-144ebdd59d3f",
+        "customer": "Rodolfo",
+        "status": "Отменен",
+        "price": 1927,
+        "start_date": "26.11.2026",
+        "end_date": "29.12.2026",
+        "delivery_days": 33
+    },
+    {
+        "order_uuid": "29f42220-fe8c-45ff-8a11-85d84a4ff1a0",
+        "customer": "Junior",
+        "status": "В пути",
+        "price": 4941,
+        "start_date": "10.12.2026",
+        "end_date": "27.12.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "eda65059-e52a-47cf-ad2d-bb5c38e84df6",
+        "customer": "Eldora",
+        "status": "Отменен",
+        "price": 1190,
+        "start_date": "14.12.2026",
+        "end_date": "23.12.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "eb6afeb2-3e60-4ee3-8537-78d56f7a1846",
+        "customer": "Jerrod",
+        "status": "Отменен",
+        "price": 4182,
+        "start_date": "21.12.2026",
+        "end_date": "06.01.2027",
+        "delivery_days": 16
+    },
+    {
+        "order_uuid": "d6929df3-0c97-47cf-807c-345b2077e2b1",
+        "customer": "Dewitt",
+        "status": "Доставлен",
+        "price": 5575,
+        "start_date": "25.10.2026",
+        "end_date": "14.11.2026",
+        "delivery_days": 20
+    },
+    {
+        "order_uuid": "88d56535-f75a-4906-b668-a32a263754da",
+        "customer": "Jada",
+        "status": "Отменен",
+        "price": 3358,
+        "start_date": "05.12.2026",
+        "end_date": "14.12.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "3152e6d0-594c-4d2b-b0d9-82072379d056",
+        "customer": "Isaiah",
+        "status": "Доставлен",
+        "price": 4353,
+        "start_date": "04.11.2026",
+        "end_date": "03.12.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "e9ad579d-8e89-4e4a-800d-5451c588b3c9",
+        "customer": "Lona",
+        "status": "В пути",
+        "price": 3660,
+        "start_date": "29.11.2026",
+        "end_date": "31.12.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "07f6922a-2a5f-44db-8f01-2a297e50fdd6",
+        "customer": "Jose",
+        "status": "В пути",
+        "price": 2916,
+        "start_date": "10.12.2026",
+        "end_date": "21.12.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "b44d71b7-7e47-4265-b3a2-9a6bf83114e5",
+        "customer": "Delmar",
+        "status": "В пути",
+        "price": 1430,
+        "start_date": "06.12.2026",
+        "end_date": "24.12.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "f4b1a479-d3be-4236-9fd0-a0384da87730",
+        "customer": "Joycelyn",
+        "status": "Доставлен",
+        "price": 5060,
+        "start_date": "08.10.2026",
+        "end_date": "25.10.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "4ca7f9d5-212b-415b-a944-c82f58cea4ee",
+        "customer": "Stephen",
+        "status": "Доставлен",
+        "price": 5305,
+        "start_date": "17.10.2026",
+        "end_date": "24.11.2026",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "1d054337-43d7-4f9b-afac-dfbdf717da9f",
+        "customer": "Malcolm",
+        "status": "Доставлен",
+        "price": 3108,
+        "start_date": "13.10.2026",
+        "end_date": "20.10.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "1396ae76-e4bd-4d1b-8a7c-6fc903f4d456",
+        "customer": "Van",
+        "status": "Доставлен",
+        "price": 4940,
+        "start_date": "17.11.2026",
+        "end_date": "30.11.2026",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "2743e8b1-819d-4b0e-97d6-e8702f15c7f9",
+        "customer": "Keli",
+        "status": "Доставлен",
+        "price": 2690,
+        "start_date": "27.10.2026",
+        "end_date": "25.11.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "7b80d232-76f2-4bac-92c2-bd009bec9560",
+        "customer": "Rickie",
+        "status": "Доставлен",
+        "price": 2261,
+        "start_date": "03.10.2026",
+        "end_date": "27.10.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "7e8416fa-d8b4-49d1-a2c6-d40d63db80fd",
+        "customer": "Suzy",
+        "status": "Оформлен",
+        "price": 3236,
+        "start_date": "26.11.2026",
+        "end_date": "05.01.2027",
+        "delivery_days": 40
+    },
+    {
+        "order_uuid": "fe5a85ea-4d81-4b2e-b909-15d031bef8d5",
+        "customer": "Rafael",
+        "status": "Отменен",
+        "price": 4972,
+        "start_date": "11.12.2026",
+        "end_date": "29.12.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "205538b2-b078-405a-ad4c-7fcac8404f87",
+        "customer": "Latoyia",
+        "status": "Доставлен",
+        "price": 3376,
+        "start_date": "07.10.2026",
+        "end_date": "08.11.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "06e81785-e228-4c32-9c55-158ed8255d7c",
+        "customer": "Freddy",
+        "status": "Оформлен",
+        "price": 1916,
+        "start_date": "14.12.2026",
+        "end_date": "30.12.2026",
+        "delivery_days": 16
+    },
+    {
+        "order_uuid": "2b0ea52a-f455-4988-a3bc-57a5d2411953",
+        "customer": "Shawana",
+        "status": "Доставлен",
+        "price": 2415,
+        "start_date": "03.11.2026",
+        "end_date": "30.11.2026",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "72ec6db6-6cf2-4316-b2c9-ecec4e717bf5",
+        "customer": "Chang",
+        "status": "Отменен",
+        "price": 3993,
+        "start_date": "28.11.2026",
+        "end_date": "02.01.2027",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "281bd6fe-1a70-4fd3-beb2-3a462958fbe3",
+        "customer": "Laverne",
+        "status": "Доставлен",
+        "price": 4185,
+        "start_date": "08.11.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "dd02e873-7633-4002-b2b1-acbab529e9e2",
+        "customer": "Britany",
+        "status": "Доставлен",
+        "price": 4269,
+        "start_date": "03.11.2026",
+        "end_date": "27.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "93762716-7327-438c-bf5a-c1d11cbc7fda",
+        "customer": "Carissa",
+        "status": "Оформлен",
+        "price": 1284,
+        "start_date": "23.11.2026",
+        "end_date": "09.12.2026",
+        "delivery_days": 16
+    },
+    {
+        "order_uuid": "5c356846-df9b-4abb-9e64-c1342dff3320",
+        "customer": "Raymonde",
+        "status": "Отменен",
+        "price": 1509,
+        "start_date": "25.12.2026",
+        "end_date": "06.01.2027",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "3be8ece8-269b-4051-bfb6-d370ceeb5455",
+        "customer": "Viola",
+        "status": "В пути",
+        "price": 4152,
+        "start_date": "19.11.2026",
+        "end_date": "17.12.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "452ece21-3504-44d8-ba22-3d37e0bcc046",
+        "customer": "Twyla",
+        "status": "Доставлен",
+        "price": 2503,
+        "start_date": "03.11.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "9e5d0877-3eeb-41c0-98e4-136a7c5c0634",
+        "customer": "Blair",
+        "status": "Доставлен",
+        "price": 4665,
+        "start_date": "20.10.2026",
+        "end_date": "26.10.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "b3a1db2d-b285-4e59-9a75-fee5694b3bdf",
+        "customer": "Jeanette",
+        "status": "Доставлен",
+        "price": 653,
+        "start_date": "25.10.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "37550fe5-8ac5-4fe3-9f45-dfd03716e903",
+        "customer": "Rossana",
+        "status": "В пути",
+        "price": 3223,
+        "start_date": "22.11.2026",
+        "end_date": "20.12.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "cdeef496-f635-4356-ac4e-dce5e3b1a912",
+        "customer": "Loren",
+        "status": "Отменен",
+        "price": 991,
+        "start_date": "14.11.2026",
+        "end_date": "21.12.2026",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "83529af4-9eb6-4c26-b9bb-8ad59366a077",
+        "customer": "Juan",
+        "status": "Доставлен",
+        "price": 5119,
+        "start_date": "19.11.2026",
+        "end_date": "01.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "002b77ba-165e-4869-bbe2-3e306ae3c206",
+        "customer": "Gayle",
+        "status": "Отменен",
+        "price": 3689,
+        "start_date": "09.11.2026",
+        "end_date": "15.12.2026",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "cd4415b0-9e80-41a6-a1fe-de8cac00e897",
+        "customer": "Gilberte",
+        "status": "Доставлен",
+        "price": 2835,
+        "start_date": "16.10.2026",
+        "end_date": "30.10.2026",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "1c296384-9e3d-4f7d-9736-de93834dbd90",
+        "customer": "Cleta",
+        "status": "Отменен",
+        "price": 3705,
+        "start_date": "29.11.2026",
+        "end_date": "09.12.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "d26d5a60-7cd2-4c47-abb1-64e364f3fa45",
+        "customer": "Lyndsay",
+        "status": "Доставлен",
+        "price": 4987,
+        "start_date": "26.10.2026",
+        "end_date": "04.12.2026",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "780d4d4f-d469-4e6f-b722-fa93188a77c0",
+        "customer": "Kory",
+        "status": "Оформлен",
+        "price": 5280,
+        "start_date": "08.12.2026",
+        "end_date": "15.01.2027",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "e8ca3abe-6ddd-4a42-a80d-8ee183ab5fbe",
+        "customer": "Qiana",
+        "status": "В пути",
+        "price": 5640,
+        "start_date": "20.12.2026",
+        "end_date": "25.12.2026",
+        "delivery_days": 5
+    },
+    {
+        "order_uuid": "3ee422bf-bf10-4827-bf0d-136f76e1cdc7",
+        "customer": "Larita",
+        "status": "Доставлен",
+        "price": 5322,
+        "start_date": "31.10.2026",
+        "end_date": "19.11.2026",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "9495cfdc-f4d4-4c42-b9de-64fd33cf3d2a",
+        "customer": "Benjamin",
+        "status": "Доставлен",
+        "price": 2932,
+        "start_date": "02.10.2026",
+        "end_date": "01.11.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "f6017acf-74b1-45a9-8fbb-3d1a631ebbe4",
+        "customer": "Eddie",
+        "status": "Доставлен",
+        "price": 2254,
+        "start_date": "08.11.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "b6f8b089-6b5a-42da-ac93-83c2595c3d6c",
+        "customer": "Bernard",
+        "status": "В пути",
+        "price": 4067,
+        "start_date": "07.12.2026",
+        "end_date": "28.12.2026",
+        "delivery_days": 21
+    },
+    {
+        "order_uuid": "83edaae4-e500-4448-bbff-c748aafe7839",
+        "customer": "Kimberely",
+        "status": "В пути",
+        "price": 2077,
+        "start_date": "13.12.2026",
+        "end_date": "22.12.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "221f63d8-d7cd-43fb-a06a-4368dbf581e7",
+        "customer": "Dotty",
+        "status": "Доставлен",
+        "price": 432,
+        "start_date": "18.10.2026",
+        "end_date": "10.11.2026",
+        "delivery_days": 23
+    },
+    {
+        "order_uuid": "b3fafa83-cc41-4144-a313-69068f1202c0",
+        "customer": "Diana",
+        "status": "Оформлен",
+        "price": 2160,
+        "start_date": "25.12.2026",
+        "end_date": "05.01.2027",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "1911d25a-d574-45c9-a6e8-d10650399504",
+        "customer": "Cleta",
+        "status": "Отменен",
+        "price": 1918,
+        "start_date": "20.12.2026",
+        "end_date": "28.01.2027",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "f84ab68f-1ef9-4e95-9cc2-6120e7893e76",
+        "customer": "Sofia",
+        "status": "Доставлен",
+        "price": 1705,
+        "start_date": "13.10.2026",
+        "end_date": "06.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "a83034da-acf1-4491-8088-810fc7eceed3",
+        "customer": "Gaye",
+        "status": "Доставлен",
+        "price": 201,
+        "start_date": "08.10.2026",
+        "end_date": "03.11.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "02c36763-ed5c-4c84-bb52-9e2fe7deb8ce",
+        "customer": "Kory",
+        "status": "Доставлен",
+        "price": 1834,
+        "start_date": "25.10.2026",
+        "end_date": "11.11.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "23fd89f0-8509-4ab5-a0d4-1b34128c41ed",
+        "customer": "Rafael",
+        "status": "В пути",
+        "price": 3864,
+        "start_date": "23.11.2026",
+        "end_date": "24.12.2026",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "ae56d1f4-5bec-4342-8abe-3efbfeafbac4",
+        "customer": "Dollie",
+        "status": "Отменен",
+        "price": 1177,
+        "start_date": "10.11.2026",
+        "end_date": "08.12.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "ff6607df-e8d2-42a3-945b-a42dbc6b1a22",
+        "customer": "Jaleesa",
+        "status": "Доставлен",
+        "price": 765,
+        "start_date": "11.10.2026",
+        "end_date": "06.11.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "f41bef06-92c5-403b-9bec-2521db1312b3",
+        "customer": "Kam",
+        "status": "Доставлен",
+        "price": 4835,
+        "start_date": "16.10.2026",
+        "end_date": "25.10.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "6bcefaaf-e5ab-4cbb-bce0-1959f44114bd",
+        "customer": "Gilberte",
+        "status": "Отменен",
+        "price": 5601,
+        "start_date": "29.10.2026",
+        "end_date": "07.12.2026",
+        "delivery_days": 39
+    },
+    {
+        "order_uuid": "641deb39-a210-473d-a597-90405268aec9",
+        "customer": "Connie",
+        "status": "В пути",
+        "price": 4342,
+        "start_date": "13.11.2026",
+        "end_date": "16.12.2026",
+        "delivery_days": 33
+    },
+    {
+        "order_uuid": "8e1eb078-2814-489b-95cc-cbc8a37eee21",
+        "customer": "Cleta",
+        "status": "Отменен",
+        "price": 2594,
+        "start_date": "06.12.2026",
+        "end_date": "14.12.2026",
+        "delivery_days": 8
+    },
+    {
+        "order_uuid": "c4f52dab-f7cc-4ec3-9a2f-88a48b449243",
+        "customer": "Dollie",
+        "status": "Доставлен",
+        "price": 1486,
+        "start_date": "23.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "2efcc3a6-deb5-4e5c-8b0b-a35d984bc5c4",
+        "customer": "Bernard",
+        "status": "Доставлен",
+        "price": 4297,
+        "start_date": "12.10.2026",
+        "end_date": "31.10.2026",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "b03fa30a-f742-495f-9490-7bc30685d096",
+        "customer": "Kimberely",
+        "status": "Оформлен",
+        "price": 3050,
+        "start_date": "25.12.2026",
+        "end_date": "25.01.2027",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "29cad80f-f72a-432a-a823-ddbcbce8c5d5",
+        "customer": "Rafael",
+        "status": "Доставлен",
+        "price": 673,
+        "start_date": "15.11.2026",
+        "end_date": "24.11.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "f2ee047c-a1f8-476b-a761-606f4463e3e0",
+        "customer": "Kelsey",
+        "status": "Доставлен",
+        "price": 1013,
+        "start_date": "20.11.2026",
+        "end_date": "02.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "4dd6ecb3-7975-4c00-a552-cd5c6d1d3e92",
+        "customer": "Jaleesa",
+        "status": "Доставлен",
+        "price": 3993,
+        "start_date": "02.11.2026",
+        "end_date": "16.11.2026",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "7e4f27a7-f93c-4e8d-b5e9-789901527869",
+        "customer": "Delila",
+        "status": "Доставлен",
+        "price": 1864,
+        "start_date": "02.10.2026",
+        "end_date": "08.11.2026",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "52938173-fda9-488c-afb4-86f4061cce08",
+        "customer": "Dotty",
+        "status": "Отменен",
+        "price": 5756,
+        "start_date": "18.11.2026",
+        "end_date": "22.12.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "c21d8a44-4dc6-4ef7-ae94-5fb7bd83963f",
+        "customer": "Jan",
+        "status": "Доставлен",
+        "price": 5668,
+        "start_date": "14.11.2026",
+        "end_date": "27.11.2026",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "385f68ea-5740-4210-b64e-300bc6f49da7",
+        "customer": "Aja",
+        "status": "Доставлен",
+        "price": 1437,
+        "start_date": "14.10.2026",
+        "end_date": "31.10.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "3ecd0fd8-77d7-4028-8a3d-e132ef7bf5a7",
+        "customer": "Kasandra",
+        "status": "Отменен",
+        "price": 974,
+        "start_date": "07.12.2026",
+        "end_date": "25.12.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "5b2d684e-f330-4bc6-984b-476256156007",
+        "customer": "Alida",
+        "status": "В пути",
+        "price": 2156,
+        "start_date": "07.12.2026",
+        "end_date": "19.12.2026",
+        "delivery_days": 12
+    },
+    {
+        "order_uuid": "992a3369-7331-4df6-8d11-57836387688e",
+        "customer": "Jan",
+        "status": "Доставлен",
+        "price": 5373,
+        "start_date": "16.11.2026",
+        "end_date": "01.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "720a49bd-70cd-47a5-80f2-1bdb396a4ecf",
+        "customer": "Ronnie",
+        "status": "Доставлен",
+        "price": 4719,
+        "start_date": "23.10.2026",
+        "end_date": "30.10.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "129b1446-0a42-4cc5-ac0e-7c0a5c4cf2bf",
+        "customer": "Chasity",
+        "status": "Доставлен",
+        "price": 4645,
+        "start_date": "23.11.2026",
+        "end_date": "29.11.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "2dde531e-2eff-47e2-94eb-c0081f03d3d2",
+        "customer": "Whitney",
+        "status": "Доставлен",
+        "price": 5259,
+        "start_date": "04.10.2026",
+        "end_date": "31.10.2026",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "c81b5cd1-87ab-4179-a08c-48aec5db996f",
+        "customer": "Sebastian",
+        "status": "Оформлен",
+        "price": 2131,
+        "start_date": "25.11.2026",
+        "end_date": "20.12.2026",
+        "delivery_days": 25
+    },
+    {
+        "order_uuid": "1f30cddf-b6db-419f-b696-10ffd2f8f579",
+        "customer": "Jaime",
+        "status": "Доставлен",
+        "price": 696,
+        "start_date": "18.11.2026",
+        "end_date": "27.11.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "4085e42c-74f9-4ad5-b7f2-a4cdb20e5ac8",
+        "customer": "Dotty",
+        "status": "Доставлен",
+        "price": 1666,
+        "start_date": "07.10.2026",
+        "end_date": "10.11.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "5446b90b-32a0-48bb-bc5c-d6720b74c50e",
+        "customer": "Delmy",
+        "status": "Доставлен",
+        "price": 4525,
+        "start_date": "08.10.2026",
+        "end_date": "15.10.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "df3d61bc-6e85-4b36-928e-3c3357a6dbe2",
+        "customer": "Merissa",
+        "status": "Отменен",
+        "price": 709,
+        "start_date": "09.11.2026",
+        "end_date": "11.12.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "be138ddf-b543-4e02-aa8f-be4d9883e21b",
+        "customer": "Nicky",
+        "status": "Отменен",
+        "price": 4451,
+        "start_date": "21.12.2026",
+        "end_date": "25.01.2027",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "c5ddb6c1-b646-4ec7-b53e-d75df6a3c6a1",
+        "customer": "Jamison",
+        "status": "Доставлен",
+        "price": 955,
+        "start_date": "30.10.2026",
+        "end_date": "28.11.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "f9f5a65e-f2f1-4668-8e3a-13aaa72c0843",
+        "customer": "Jennie",
+        "status": "В пути",
+        "price": 5386,
+        "start_date": "26.11.2026",
+        "end_date": "11.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "1b3a1098-a2c8-4c66-a23d-02b1d389dbc5",
+        "customer": "Kelsey",
+        "status": "Отменен",
+        "price": 5218,
+        "start_date": "27.12.2026",
+        "end_date": "02.02.2027",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "5d59d6dc-f04d-4ac1-a7b3-d6f7cd05e1df",
+        "customer": "Jaleesa",
+        "status": "В пути",
+        "price": 1601,
+        "start_date": "23.12.2026",
+        "end_date": "11.01.2027",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "629014ad-5cb9-4455-bc3e-21d42f79053f",
+        "customer": "Jenny",
+        "status": "Доставлен",
+        "price": 352,
+        "start_date": "05.10.2026",
+        "end_date": "31.10.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "e7d13e4a-fafc-4986-a5c1-926ce0c59c00",
+        "customer": "Greg",
+        "status": "Доставлен",
+        "price": 1515,
+        "start_date": "25.11.2026",
+        "end_date": "06.12.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "4a10a95c-42cd-48d2-bfe1-42d8b7c2c798",
+        "customer": "Mayola",
+        "status": "Доставлен",
+        "price": 2075,
+        "start_date": "14.11.2026",
+        "end_date": "25.11.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "487436ef-63ff-4570-9224-010d860602e0",
+        "customer": "Linnie",
+        "status": "Отменен",
+        "price": 4040,
+        "start_date": "23.11.2026",
+        "end_date": "23.12.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "95853500-b134-499e-bc15-58b244e3ac8c",
+        "customer": "Aja",
+        "status": "Оформлен",
+        "price": 5254,
+        "start_date": "05.11.2026",
+        "end_date": "10.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "7db610cf-e97a-47bc-8ac4-3deb01a15c92",
+        "customer": "Connie",
+        "status": "Отменен",
+        "price": 2997,
+        "start_date": "27.11.2026",
+        "end_date": "23.12.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "d848ece1-5aa3-40fb-8b9d-4fcc8c4bcbf9",
+        "customer": "Cesar",
+        "status": "Доставлен",
+        "price": 2191,
+        "start_date": "29.11.2026",
+        "end_date": "04.12.2026",
+        "delivery_days": 5
+    },
+    {
+        "order_uuid": "0b47a0dd-2786-4bef-b826-7339a8598dd3",
+        "customer": "Prince",
+        "status": "Отменен",
+        "price": 3568,
+        "start_date": "13.11.2026",
+        "end_date": "13.12.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "f691cb45-b783-4d09-8c84-1cd551fcc35e",
+        "customer": "Forrest",
+        "status": "Оформлен",
+        "price": 5171,
+        "start_date": "15.12.2026",
+        "end_date": "18.01.2027",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "babe27ca-868b-422c-bf09-6b4a1c9b57db",
+        "customer": "Gaye",
+        "status": "Отменен",
+        "price": 2670,
+        "start_date": "21.12.2026",
+        "end_date": "03.01.2027",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "09604a74-643f-41c3-8503-632ad17da961",
+        "customer": "Tegan",
+        "status": "Отменен",
+        "price": 2873,
+        "start_date": "23.11.2026",
+        "end_date": "19.12.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "deac963a-c7d4-4d86-a946-9fc2091fe312",
+        "customer": "Diana",
+        "status": "Отменен",
+        "price": 5792,
+        "start_date": "14.12.2026",
+        "end_date": "12.01.2027",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "cea6a9ef-f89d-4633-893f-9704fa6df871",
+        "customer": "Cesar",
+        "status": "Отменен",
+        "price": 2547,
+        "start_date": "25.11.2026",
+        "end_date": "02.01.2027",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "96063f2e-28a1-4934-9e6f-3d2c91c14aea",
+        "customer": "Ronnie",
+        "status": "Отменен",
+        "price": 1333,
+        "start_date": "13.11.2026",
+        "end_date": "18.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "37f8cc7f-6512-45a6-a772-0ea1f38011a7",
+        "customer": "Bobby",
+        "status": "Доставлен",
+        "price": 3329,
+        "start_date": "19.11.2026",
+        "end_date": "25.11.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "0c1876bc-8188-43be-ba0a-9a9ba9703f16",
+        "customer": "Kam",
+        "status": "Отменен",
+        "price": 1918,
+        "start_date": "21.11.2026",
+        "end_date": "26.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "9089513d-1aeb-42f2-942c-60f125a93f48",
+        "customer": "Patrick",
+        "status": "Оформлен",
+        "price": 3005,
+        "start_date": "21.11.2026",
+        "end_date": "26.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "d18ebff7-e1fb-4390-8d83-bf1e2f3047da",
+        "customer": "Reuben",
+        "status": "Доставлен",
+        "price": 3863,
+        "start_date": "31.10.2026",
+        "end_date": "24.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "fccb2d89-1d22-4619-a47c-44b15e4b11aa",
+        "customer": "Kam",
+        "status": "Доставлен",
+        "price": 1971,
+        "start_date": "05.10.2026",
+        "end_date": "20.10.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "6ce86838-2594-45da-9a1a-f17275d90134",
+        "customer": "Forrest",
+        "status": "Доставлен",
+        "price": 2711,
+        "start_date": "15.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 14
+    },
+    {
+        "order_uuid": "206b1b2c-92eb-4f01-bece-1f84447eed48",
+        "customer": "Joaquin",
+        "status": "В пути",
+        "price": 1018,
+        "start_date": "22.12.2026",
+        "end_date": "09.01.2027",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "fd936629-6011-4b37-b681-b67c27ddbc33",
+        "customer": "Ellie",
+        "status": "Доставлен",
+        "price": 4138,
+        "start_date": "14.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "901f5e9d-2f68-4b2c-9941-23d9702d8d73",
+        "customer": "Hal",
+        "status": "Отменен",
+        "price": 5886,
+        "start_date": "26.12.2026",
+        "end_date": "08.01.2027",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "26946665-83f3-4508-85c3-e50061b3eca5",
+        "customer": "Bobby",
+        "status": "Отменен",
+        "price": 5685,
+        "start_date": "08.12.2026",
+        "end_date": "13.01.2027",
+        "delivery_days": 36
+    },
+    {
+        "order_uuid": "4ccfb4c4-45c6-49e1-b20a-2c6885e6ebf5",
+        "customer": "Sofia",
+        "status": "Оформлен",
+        "price": 1025,
+        "start_date": "14.12.2026",
+        "end_date": "22.12.2026",
+        "delivery_days": 8
+    },
+    {
+        "order_uuid": "e4fe94ce-6c87-4b20-bedd-ab099b726219",
+        "customer": "Florrie",
+        "status": "В пути",
+        "price": 5019,
+        "start_date": "28.11.2026",
+        "end_date": "20.12.2026",
+        "delivery_days": 22
+    },
+    {
+        "order_uuid": "6cee73e2-68d9-45b1-9a58-a823949e9fa9",
+        "customer": "Josef",
+        "status": "Отменен",
+        "price": 4336,
+        "start_date": "29.12.2026",
+        "end_date": "19.01.2027",
+        "delivery_days": 21
+    },
+    {
+        "order_uuid": "4b43207c-64e0-49ed-8630-8133df5acab2",
+        "customer": "Jan",
+        "status": "Доставлен",
+        "price": 2357,
+        "start_date": "04.11.2026",
+        "end_date": "14.11.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "abed4461-5676-430d-a28e-4442d518f773",
+        "customer": "Florrie",
+        "status": "Оформлен",
+        "price": 916,
+        "start_date": "21.12.2026",
+        "end_date": "17.01.2027",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "ec9629ed-fe78-4b70-aa01-612e5179117d",
+        "customer": "Sofia",
+        "status": "Доставлен",
+        "price": 5893,
+        "start_date": "18.10.2026",
+        "end_date": "18.11.2026",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "35fa0865-df72-46fd-a84d-90588c8e515e",
+        "customer": "German",
+        "status": "Доставлен",
+        "price": 761,
+        "start_date": "26.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "fed191df-c145-4ae7-90e7-0501b07a0ec8",
+        "customer": "Marcie",
+        "status": "Доставлен",
+        "price": 3512,
+        "start_date": "22.10.2026",
+        "end_date": "31.10.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "24676f34-69d4-4349-8f24-e3edc18a2f1a",
+        "customer": "Lincoln",
+        "status": "В пути",
+        "price": 2832,
+        "start_date": "01.12.2026",
+        "end_date": "14.12.2026",
+        "delivery_days": 13
+    },
+    {
+        "order_uuid": "2dad6278-82b4-4a6c-8e17-42f2ac3bdd2e",
+        "customer": "Miguel",
+        "status": "Доставлен",
+        "price": 4676,
+        "start_date": "04.11.2026",
+        "end_date": "03.12.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "8140c9f3-f22f-4803-a822-c3994c3f8da9",
+        "customer": "Rafael",
+        "status": "Доставлен",
+        "price": 2326,
+        "start_date": "23.10.2026",
+        "end_date": "10.11.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "f18a23d2-051e-430e-b131-a1da10d21937",
+        "customer": "Ellie",
+        "status": "Отменен",
+        "price": 5801,
+        "start_date": "01.12.2026",
+        "end_date": "02.01.2027",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "03459bdf-a389-42b5-ae30-234fa0fb0022",
+        "customer": "Dino",
+        "status": "Доставлен",
+        "price": 4938,
+        "start_date": "30.10.2026",
+        "end_date": "09.11.2026",
+        "delivery_days": 10
+    },
+    {
+        "order_uuid": "6b440a86-5405-473f-906e-12cdbe52c071",
+        "customer": "Patrina",
+        "status": "Доставлен",
+        "price": 4302,
+        "start_date": "05.11.2026",
+        "end_date": "30.11.2026",
+        "delivery_days": 25
+    },
+    {
+        "order_uuid": "f4d52eb3-d3b0-414c-a224-6f7afe642235",
+        "customer": "Spring",
+        "status": "Оформлен",
+        "price": 1060,
+        "start_date": "05.12.2026",
+        "end_date": "05.01.2027",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "fa4974da-7b77-47a0-a913-8e4833127183",
+        "customer": "Ilana",
+        "status": "Доставлен",
+        "price": 210,
+        "start_date": "23.10.2026",
+        "end_date": "12.11.2026",
+        "delivery_days": 20
+    },
+    {
+        "order_uuid": "b7ece592-5694-41fa-b98b-d6a91e9da2b6",
+        "customer": "Jann",
+        "status": "В пути",
+        "price": 5396,
+        "start_date": "21.12.2026",
+        "end_date": "25.01.2027",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "5ac15279-de82-464e-843c-7861350059d2",
+        "customer": "Tawanda",
+        "status": "Доставлен",
+        "price": 3644,
+        "start_date": "07.10.2026",
+        "end_date": "04.11.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "13d32b58-ef65-4651-9346-c4a46a089b63",
+        "customer": "Lorette",
+        "status": "Отменен",
+        "price": 3632,
+        "start_date": "25.11.2026",
+        "end_date": "24.12.2026",
+        "delivery_days": 29
+    },
+    {
+        "order_uuid": "2f2ae0a6-09f0-403f-9bb0-eae095135a8e",
+        "customer": "Jere",
+        "status": "Доставлен",
+        "price": 5212,
+        "start_date": "31.10.2026",
+        "end_date": "26.11.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "1e6227bd-1754-4a1d-b4d4-e73b0f53b310",
+        "customer": "Spring",
+        "status": "Отменен",
+        "price": 3513,
+        "start_date": "17.11.2026",
+        "end_date": "24.12.2026",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "a45bc4a6-fd27-42d6-ae92-3aedbb7e8d0f",
+        "customer": "Ilana",
+        "status": "Доставлен",
+        "price": 5339,
+        "start_date": "04.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 25
+    },
+    {
+        "order_uuid": "7369a035-cbb6-4a32-981c-caccd2ad1937",
+        "customer": "Jamey",
+        "status": "В пути",
+        "price": 2776,
+        "start_date": "02.12.2026",
+        "end_date": "18.12.2026",
+        "delivery_days": 16
+    },
+    {
+        "order_uuid": "9263f9ab-1780-4386-bd11-864505e97ea8",
+        "customer": "Rafael",
+        "status": "Доставлен",
+        "price": 3399,
+        "start_date": "15.11.2026",
+        "end_date": "05.12.2026",
+        "delivery_days": 20
+    },
+    {
+        "order_uuid": "e2685492-d2ee-42e7-91cf-25dc7f67f675",
+        "customer": "Leonardo",
+        "status": "Доставлен",
+        "price": 3251,
+        "start_date": "14.11.2026",
+        "end_date": "06.12.2026",
+        "delivery_days": 22
+    },
+    {
+        "order_uuid": "cacf2a2f-e67d-4ff0-ac55-252d16c3244e",
+        "customer": "Dollie",
+        "status": "Доставлен",
+        "price": 3013,
+        "start_date": "30.10.2026",
+        "end_date": "30.11.2026",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "4a6725bb-8c05-4b8c-9329-3e324a02ea7b",
+        "customer": "Gaye",
+        "status": "Доставлен",
+        "price": 1965,
+        "start_date": "05.10.2026",
+        "end_date": "12.11.2026",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "3b2d13a5-0f3e-46af-b828-c226f3d36c1a",
+        "customer": "Jonah",
+        "status": "Оформлен",
+        "price": 4340,
+        "start_date": "14.11.2026",
+        "end_date": "22.12.2026",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "ea16e770-0f9d-4afe-a82e-a3272b6bf7d6",
+        "customer": "Kesha",
+        "status": "Отменен",
+        "price": 5281,
+        "start_date": "04.11.2026",
+        "end_date": "09.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "f855a05e-8046-4bef-a02d-02c6fccb56a3",
+        "customer": "Diana",
+        "status": "Доставлен",
+        "price": 738,
+        "start_date": "07.11.2026",
+        "end_date": "05.12.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "bd17319c-3a9b-430a-a10f-8ad65cb40ccb",
+        "customer": "Tawanda",
+        "status": "Доставлен",
+        "price": 2116,
+        "start_date": "05.10.2026",
+        "end_date": "13.10.2026",
+        "delivery_days": 8
+    },
+    {
+        "order_uuid": "2f3fc677-5533-4a65-bc1a-325acdf0ac22",
+        "customer": "Delila",
+        "status": "Оформлен",
+        "price": 5099,
+        "start_date": "28.12.2026",
+        "end_date": "23.01.2027",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "004c7d8a-70f6-411b-94bb-f6fd2227e227",
+        "customer": "Kurt",
+        "status": "В пути",
+        "price": 2674,
+        "start_date": "30.11.2026",
+        "end_date": "15.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "258903b5-2abf-4846-9c5a-76b9f336eb15",
+        "customer": "Shavonne",
+        "status": "Отменен",
+        "price": 3953,
+        "start_date": "10.11.2026",
+        "end_date": "07.12.2026",
+        "delivery_days": 27
+    },
+    {
+        "order_uuid": "b5bd7122-380d-46a9-85e6-020140d33c67",
+        "customer": "Delila",
+        "status": "Доставлен",
+        "price": 996,
+        "start_date": "20.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "971c7a8c-9912-4655-8403-024a1c401b32",
+        "customer": "Shane",
+        "status": "В пути",
+        "price": 1352,
+        "start_date": "20.11.2026",
+        "end_date": "14.12.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "fd016f03-9c62-4539-9a07-a0772489d199",
+        "customer": "Kam",
+        "status": "Отменен",
+        "price": 5992,
+        "start_date": "27.12.2026",
+        "end_date": "03.02.2027",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "7519240b-3209-4a19-a9d3-7cd1096eeb53",
+        "customer": "Delmy",
+        "status": "Доставлен",
+        "price": 2993,
+        "start_date": "11.11.2026",
+        "end_date": "04.12.2026",
+        "delivery_days": 23
+    },
+    {
+        "order_uuid": "d02bab6c-eb19-4c3d-b176-bb4e3ea1e4c2",
+        "customer": "Merissa",
+        "status": "Доставлен",
+        "price": 2960,
+        "start_date": "25.11.2026",
+        "end_date": "06.12.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "43fb0eaf-80b7-4cb9-ab6d-d74c9ca2b610",
+        "customer": "Nicky",
+        "status": "В пути",
+        "price": 5199,
+        "start_date": "02.12.2026",
+        "end_date": "17.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "57af36d8-8a3e-4185-bd42-cd4cb84e2c4c",
+        "customer": "Jamison",
+        "status": "В пути",
+        "price": 2886,
+        "start_date": "15.11.2026",
+        "end_date": "07.12.2026",
+        "delivery_days": 22
+    },
+    {
+        "order_uuid": "ded6f01d-b671-4ce1-9ade-b411722c3de0",
+        "customer": "Chasity",
+        "status": "Отменен",
+        "price": 5420,
+        "start_date": "24.11.2026",
+        "end_date": "31.12.2026",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "a6a37b12-faa5-4d0c-b67a-8f2a2925e59b",
+        "customer": "Wyatt",
+        "status": "Доставлен",
+        "price": 4311,
+        "start_date": "27.10.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 19
+    },
+    {
+        "order_uuid": "58c49b17-a75e-4ab4-8bee-14a76ca46c53",
+        "customer": "Marylyn",
+        "status": "Отменен",
+        "price": 1233,
+        "start_date": "19.11.2026",
+        "end_date": "24.12.2026",
+        "delivery_days": 35
+    },
+    {
+        "order_uuid": "ac6f0a4d-79dc-4907-9871-beeedb0cd44c",
+        "customer": "Travis",
+        "status": "Доставлен",
+        "price": 5465,
+        "start_date": "01.10.2026",
+        "end_date": "08.10.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "4e8a9625-22bc-4767-883f-36ab957291c9",
+        "customer": "Jeramy",
+        "status": "Оформлен",
+        "price": 5762,
+        "start_date": "18.11.2026",
+        "end_date": "16.12.2026",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "d8487a18-32ee-453f-b22f-d47a9112f1d5",
+        "customer": "Jennie",
+        "status": "Отменен",
+        "price": 3864,
+        "start_date": "13.12.2026",
+        "end_date": "22.01.2027",
+        "delivery_days": 40
+    },
+    {
+        "order_uuid": "88e4be59-b097-4e3c-9318-48d8505809c7",
+        "customer": "Shondra",
+        "status": "Доставлен",
+        "price": 1596,
+        "start_date": "02.10.2026",
+        "end_date": "08.11.2026",
+        "delivery_days": 37
+    },
+    {
+        "order_uuid": "57ca00ff-5cab-4c3c-b8b8-a0e1dc6823fc",
+        "customer": "Rafael",
+        "status": "Доставлен",
+        "price": 2477,
+        "start_date": "28.10.2026",
+        "end_date": "21.11.2026",
+        "delivery_days": 24
+    },
+    {
+        "order_uuid": "537f66ce-a520-4e4d-88ac-cecfc95c9a41",
+        "customer": "Rafael",
+        "status": "Доставлен",
+        "price": 2816,
+        "start_date": "13.10.2026",
+        "end_date": "08.11.2026",
+        "delivery_days": 26
+    },
+    {
+        "order_uuid": "5d1c4040-5713-4b5a-b73d-b4734de5feb6",
+        "customer": "Michal",
+        "status": "Отменен",
+        "price": 5863,
+        "start_date": "22.12.2026",
+        "end_date": "19.01.2027",
+        "delivery_days": 28
+    },
+    {
+        "order_uuid": "816683f8-efe8-4881-b296-1aa011dbdae4",
+        "customer": "Jeramy",
+        "status": "Доставлен",
+        "price": 5532,
+        "start_date": "01.11.2026",
+        "end_date": "01.12.2026",
+        "delivery_days": 30
+    },
+    {
+        "order_uuid": "c8994ec0-d7ff-45fd-a58b-51162b3024c5",
+        "customer": "Davis",
+        "status": "Доставлен",
+        "price": 5792,
+        "start_date": "04.11.2026",
+        "end_date": "10.11.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "3c17823e-780d-41c8-9ff8-22469447c5e5",
+        "customer": "Jere",
+        "status": "Доставлен",
+        "price": 5183,
+        "start_date": "04.11.2026",
+        "end_date": "15.11.2026",
+        "delivery_days": 11
+    },
+    {
+        "order_uuid": "4f05d1bb-d1b1-4cf1-afcd-caf4ee290899",
+        "customer": "Laci",
+        "status": "Доставлен",
+        "price": 5803,
+        "start_date": "21.10.2026",
+        "end_date": "29.10.2026",
+        "delivery_days": 8
+    },
+    {
+        "order_uuid": "79e21bfd-2002-415e-bdf7-fa0df53fdfb9",
+        "customer": "Connie",
+        "status": "В пути",
+        "price": 4967,
+        "start_date": "12.12.2026",
+        "end_date": "12.01.2027",
+        "delivery_days": 31
+    },
+    {
+        "order_uuid": "3b00ee48-300e-44f2-a5be-73e58689aa0e",
+        "customer": "Wyatt",
+        "status": "В пути",
+        "price": 5034,
+        "start_date": "03.12.2026",
+        "end_date": "20.12.2026",
+        "delivery_days": 17
+    },
+    {
+        "order_uuid": "6c974f53-6e81-40ce-af9e-f33d5e4373e8",
+        "customer": "Marylyn",
+        "status": "Отменен",
+        "price": 2327,
+        "start_date": "24.12.2026",
+        "end_date": "31.01.2027",
+        "delivery_days": 38
+    },
+    {
+        "order_uuid": "9681d5d5-fe3c-40c6-b805-d41437128f1c",
+        "customer": "Travis",
+        "status": "Доставлен",
+        "price": 3304,
+        "start_date": "28.11.2026",
+        "end_date": "04.12.2026",
+        "delivery_days": 6
+    },
+    {
+        "order_uuid": "2ba7489e-10ac-4136-8e4c-6adcea577888",
+        "customer": "Diana",
+        "status": "Доставлен",
+        "price": 1421,
+        "start_date": "03.11.2026",
+        "end_date": "05.12.2026",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "185f7687-b5ac-48b7-938c-39f76c181b99",
+        "customer": "Anton",
+        "status": "Доставлен",
+        "price": 2138,
+        "start_date": "10.10.2026",
+        "end_date": "13.11.2026",
+        "delivery_days": 34
+    },
+    {
+        "order_uuid": "0cfc3706-2df5-482b-8365-7b562f31dd21",
+        "customer": "Gaye",
+        "status": "Доставлен",
+        "price": 2750,
+        "start_date": "06.11.2026",
+        "end_date": "29.11.2026",
+        "delivery_days": 23
+    },
+    {
+        "order_uuid": "092d7eb8-3feb-4fb1-9cd9-90880d04ca04",
+        "customer": "Jere",
+        "status": "Доставлен",
+        "price": 826,
+        "start_date": "03.10.2026",
+        "end_date": "10.10.2026",
+        "delivery_days": 7
+    },
+    {
+        "order_uuid": "7b7e29ea-3db3-471f-b7b6-c60afd55a25c",
+        "customer": "Jonah",
+        "status": "В пути",
+        "price": 4209,
+        "start_date": "30.11.2026",
+        "end_date": "01.01.2027",
+        "delivery_days": 32
+    },
+    {
+        "order_uuid": "fe63aa14-dab9-4b74-a7cf-e4300bc6bee4",
+        "customer": "Shondra",
+        "status": "Доставлен",
+        "price": 4111,
+        "start_date": "16.11.2026",
+        "end_date": "01.12.2026",
+        "delivery_days": 15
+    },
+    {
+        "order_uuid": "21d3abd2-ee9e-4f10-990b-69cf60baa754",
+        "customer": "Dollie",
+        "status": "Доставлен",
+        "price": 4261,
+        "start_date": "21.10.2026",
+        "end_date": "13.11.2026",
+        "delivery_days": 23
+    },
+    {
+        "order_uuid": "a36ab8cf-8c14-4f97-8904-53e1244ecbc0",
+        "customer": "Jann",
+        "status": "Доставлен",
+        "price": 5327,
+        "start_date": "06.10.2026",
+        "end_date": "15.10.2026",
+        "delivery_days": 9
+    },
+    {
+        "order_uuid": "cecd644a-60e9-4ddd-ae52-5473a21bb875",
+        "customer": "Travis",
+        "status": "Оформлен",
+        "price": 1875,
+        "start_date": "12.12.2026",
+        "end_date": "30.12.2026",
+        "delivery_days": 18
+    },
+    {
+        "order_uuid": "e9e7fe8e-9b80-412f-83d7-c145baa6657c",
+        "customer": "Dotty",
+        "status": "Доставлен",
+        "price": 2733,
+        "start_date": "09.11.2026",
+        "end_date": "20.11.2026",
+        "delivery_days": 11
+    }
+]
